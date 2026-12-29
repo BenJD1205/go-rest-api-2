@@ -1,0 +1,21 @@
+.env
+.env.*
+!.env.example
+
+# Private keys and secret stores
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+/secrets/
+
+# Go build and test artifacts
+/bin/
+*.exe
+*.test
+*.out
+coverage.out
+
+# Logs
+*.log
